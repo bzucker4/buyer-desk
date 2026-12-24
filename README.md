@@ -26,6 +26,10 @@ Buyer Reply Kit never makes up a refund policy, a deadline or a product feature.
 - Offer a buyer something in exchange for a better review.
 - Blame the buyer.
 
+## Works well with
+
+**Seller Ops**, also by Atlas Creative, writes and checks product listings, compares stores and sums up weekly sales. Find it by name in the Claude directory.
+
 ## Privacy
 
 Buyer Reply Kit contains written instructions only. It has no server, analytics or telemetry, and sends nothing to Atlas Creative. It leaves buyers' names, email addresses and order numbers out of any file it saves.
