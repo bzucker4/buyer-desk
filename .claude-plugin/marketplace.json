@@ -1,8 +1,8 @@
 {
-  "name": "atlas-creative-buyer-desk",
+  "name": "atlas-creative-buyer-reply-kit",
   "owner": { "name": "Atlas Creative", "email": "atlascreative95@gmail.com" },
   "metadata": { "description": "Buyer support help for digital product sellers, by Atlas Creative." },
   "plugins": [
-    { "name": "buyer-desk", "source": "./", "description": "Buyer replies, refund decisions, review responses and FAQs for digital product sellers." }
+    { "name": "buyer-reply-kit", "source": "./", "description": "Buyer replies, refund decisions, review responses and FAQs for digital product sellers." }
   ]
 }

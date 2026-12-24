@@ -1,6 +1,6 @@
 # Support rules
 
-Every skill in Buyer Desk follows these rules.
+Every skill in Buyer Reply Kit follows these rules.
 
 ## Facts
 
