@@ -18,6 +18,6 @@ Read `references/support-rules.md` in this plugin's folder first, then `support-
 4. **Suggest prevention.** For each of the top three groups, give the exact sentence to add to the listing, the receipt message or the product file, and say where it goes. This matters more than the FAQ, because most buyers write before they read one.
 5. **Flag product problems.** If a group is really a fault, say so and put it first. An FAQ entry is not a fix.
 
-Save the result as `buyer-faq.md` with three parts: What buyers ask (the counts), FAQ, and Changes that prevent questions. Follow the "Saved files" rule about personal details.
+Unless the seller asked for no files, save the result as `buyer-faq.md`. Give it three parts: What buyers ask (the counts), FAQ, and Changes that prevent questions. Follow the "Saved files" rule about personal details.
 
 If the seller wants saved replies too, write each one as a short message with `[NAME]` as the only blank, and add them as a fourth part.

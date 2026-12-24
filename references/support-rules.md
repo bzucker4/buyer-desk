@@ -29,7 +29,7 @@ Every skill in Buyer Desk follows these rules.
 
 ## Tell the seller first
 
-Stop and explain before drafting a normal reply when a message includes any of these:
+Explain first, above any draft, when a message includes any of these:
 
 - a payment dispute or chargeback, or a threat of one
 - a legal threat, or a claim about copyright or trademark
@@ -38,7 +38,7 @@ Stop and explain before drafting a normal reply when a message includes any of t
 - a threat of harm, or a buyer who may be in danger
 - signs of a scam, such as a request to continue on another service, an overpayment, or a suspicious attachment
 
-Say what you noticed, what is at stake, and what the seller should check. Offer a short neutral holding reply that commits to nothing. For danger, put the person's safety ahead of the sale.
+Say what you noticed, what is at stake, and what the seller should check. For a review threat, then go on with the skill's normal steps. For the others, offer only a short neutral holding reply that commits to nothing, until the seller has checked. For danger, put the person's safety ahead of the sale.
 
 ## Saved files
 
