@@ -1,0 +1,12 @@
+{
+  "name": "buyer-desk",
+  "displayName": "Buyer Desk",
+  "version": "0.1.0",
+  "description": "Customer support for digital product sellers: draft replies to buyer messages, work through refund requests against your own policy, answer reviews, and turn repeat questions into an FAQ.",
+  "author": { "name": "Atlas Creative", "email": "atlascreative95@gmail.com" },
+  "homepage": "https://github.com/bzucker4/buyer-desk",
+  "repository": "https://github.com/bzucker4/buyer-desk",
+  "license": "MIT",
+  "keywords": ["customer support", "refunds", "reviews", "faq", "digital products", "etsy", "gumroad"],
+  "icon": "./.claude-plugin/icon.png"
+}
